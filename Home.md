@@ -9,3 +9,5 @@ Below are some insight resources for a broader view of the project.
 [link to census data](https://data.census.gov/)
 
 [link to fbi data](https://crime-data-explorer.fr.cloud.gov/pages/explorer/crime/crime-trend)
+
+[kmeans example](https://github.com/YusufGulcan/Business-Location-Prediction)
